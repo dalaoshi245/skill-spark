@@ -1,26 +1,26 @@
 {
   "anthropics/skills": {
-    "stars": 202035,
-    "forks": 23642,
+    "stars": 202483,
+    "forks": 23700,
     "pushedAt": "2026-11-16T14:22:50Z",
     "archived": false,
     "license": null,
-    "fetchedAt": "2026-11-29T07:14:39.935Z"
+    "fetchedAt": "2026-11-30T08:03:31.543Z"
   },
   "addyosmani/agent-skills": {
-    "stars": 121086,
-    "forks": 12589,
+    "stars": 121452,
+    "forks": 12635,
     "pushedAt": "2026-11-24T07:11:17Z",
     "archived": false,
     "license": "MIT",
-    "fetchedAt": "2026-11-29T07:14:39.935Z"
+    "fetchedAt": "2026-11-30T08:03:31.543Z"
   },
   "obra/superpowers": {
-    "stars": 329309,
-    "forks": 29304,
+    "stars": 330158,
+    "forks": 29422,
     "pushedAt": "2026-11-28T05:13:56Z",
     "archived": false,
     "license": "MIT",
-    "fetchedAt": "2026-11-29T07:14:39.935Z"
+    "fetchedAt": "2026-11-30T08:03:31.543Z"
   }
 }
